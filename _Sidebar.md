@@ -1,1 +1,6 @@
-This is a sidebar
+Contents
+
+* intro
+* chapter 1
+  * chapter 1.1
+  * chapter 1.2
